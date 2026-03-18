@@ -1,0 +1,18 @@
+// LP 用デザイントークン（figmamake.md: 色・フォントはトンマナに合わせて統一）
+$color-main: #2563eb;
+$color-accent: #0ea5e9;
+$color-text: #1e293b;
+$color-text-muted: #64748b;
+$color-bg: #ffffff;
+$color-bg-alt: #f8fafc;
+$color-bg-dark: #0f172a;
+$font-display: 'Outfit', 'Noto Sans JP', sans-serif;
+$font-body: 'Noto Sans JP', sans-serif;
+$max-width: 1440px;
+$space-unit: 8px;
+$space-xs: $space-unit * 2;
+$space-sm: $space-unit * 4;
+$space-md: $space-unit * 6;
+$space-lg: $space-unit * 10;
+$space-xl: $space-unit * 14;
+$space-2xl: $space-unit * 20;

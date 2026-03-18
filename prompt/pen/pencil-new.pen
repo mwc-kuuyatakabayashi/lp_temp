@@ -1,0 +1,4899 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 1165,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "rYzgh",
+      "x": 0,
+      "y": 0,
+      "name": "Landing Page (Desktop)",
+      "theme": {
+        "device": "desktop"
+      },
+      "width": 1440,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "jdS7h",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "gap": 32,
+          "padding": [
+            0,
+            48
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "liGT8",
+              "name": "logo",
+              "fill": "#1a1a1a",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "V6gdj",
+              "name": "navRow",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "0aq0K",
+                  "name": "nav1",
+                  "fill": "#555",
+                  "content": "Features",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "ZVQpq",
+                  "name": "nav2",
+                  "fill": "#555",
+                  "content": "Pricing",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "BKrzp",
+                  "name": "nav3",
+                  "fill": "#555",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NSfUW",
+              "name": "ctaHeader",
+              "fill": "#6366F1",
+              "cornerRadius": 8,
+              "padding": [
+                12,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "8dFFt",
+                  "name": "ctaHeaderText",
+                  "fill": "#FFFFFF",
+                  "content": "Get Started",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "1KubO",
+          "name": "Hero",
+          "width": "fill_container",
+          "fill": "#F8FAFC",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "2m7kp",
+              "name": "heroHeadline",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "シンプルで、誰でも使える",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "u2RDp",
+              "name": "heroSub",
+              "fill": "#64748b",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "あなたのビジネスを次のステージへ。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "YCdkn",
+              "name": "ctaHero",
+              "fill": "#6366F1",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                32
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZdTQp",
+                  "name": "ctaHeroText",
+                  "fill": "#FFFFFF",
+                  "content": "無料で始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Tcj21",
+          "name": "Features",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "EzGcu",
+              "name": "featuresTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "3つの特徴",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "fKVGe",
+              "name": "cardsRow",
+              "width": "fill_container",
+              "gap": 24,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xphrR",
+                  "name": "card1",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cwHkf",
+                      "name": "card1Title",
+                      "fill": "#1a1a1a",
+                      "content": "簡単セットアップ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pb2BX",
+                      "name": "card1Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "数分で始められる、シンプルな導入",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aXB7p",
+                  "name": "card2",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "F39BQ",
+                      "name": "card2Title",
+                      "fill": "#1a1a1a",
+                      "content": "柔軟なカスタマイズ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PCs63",
+                      "name": "card2Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて自由に調整",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "2N8HT",
+                  "name": "card3",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qzGNu",
+                      "name": "card3Title",
+                      "fill": "#1a1a1a",
+                      "content": "安心のサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RAgaF",
+                      "name": "card3Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "いつでも専門チームがサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qVn8c",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#1e293b",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            32,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Gpljd",
+              "name": "footerLogo",
+              "fill": "#FFFFFF",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "qHIup",
+              "name": "footerCopy",
+              "fill": "#94a3b8",
+              "content": "2025 Company. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jekYV",
+          "name": "How it works",
+          "width": "fill_container",
+          "fill": "#F8FAFC",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "TjS3N",
+              "name": "howTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "使い方は3ステップ",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "H3TiN",
+              "name": "stepsRow",
+              "width": "fill_container",
+              "gap": 48,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DjliY",
+                  "name": "step1",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "7qCdF",
+                      "name": "step1Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "diCFn",
+                          "name": "step1NumT",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "plL5E",
+                      "name": "step1T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "アカウント作成",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yNJ1L",
+                      "name": "step1D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "メールアドレスで無料登録",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8SO5v",
+                  "name": "step2",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yh2T2",
+                      "name": "step2Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nfhw3",
+                          "name": "step2NumT",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Eqcil",
+                      "name": "step2T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "設定をカスタマイズ",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "9xnd3",
+                      "name": "step2D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて設定",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SotDj",
+                  "name": "step3",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nJCQy",
+                      "name": "step3Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "T7XcL",
+                          "name": "step3NumT",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "h9tjh",
+                      "name": "step3T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "運用開始",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vjmxX",
+                      "name": "step3D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "すぐに使い始められます",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "K08eZ",
+          "name": "Social proof",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "1EvNs",
+              "name": "socialTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "導入企業の声",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "4fIPq",
+              "name": "statsRow",
+              "width": "fill_container",
+              "gap": 64,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VChqe",
+                  "name": "stat1",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uFGJ4",
+                      "name": "stat1Num",
+                      "fill": "#6366F1",
+                      "content": "500+",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ETHC5",
+                      "name": "stat1Label",
+                      "fill": "#64748b",
+                      "content": "導入企業数",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oz906",
+                  "name": "stat2",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5vMXR",
+                      "name": "stat2Num",
+                      "fill": "#6366F1",
+                      "content": "98%",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MDw2h",
+                      "name": "stat2Label",
+                      "fill": "#64748b",
+                      "content": "満足度",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "v5pNa",
+                  "name": "stat3",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RMotF",
+                      "name": "stat3Num",
+                      "fill": "#6366F1",
+                      "content": "24/7",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "smaed",
+                      "name": "stat3Label",
+                      "fill": "#64748b",
+                      "content": "サポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ozmkp",
+              "name": "testimonial",
+              "width": 600,
+              "fill": "#F8FAFC",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "2Rlzq",
+                  "name": "testQuote",
+                  "fill": "#475569",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "導入後、業務効率が大幅に改善しました。サポートも迅速で安心して使えています。",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "IIcsy",
+                  "name": "testAuthor",
+                  "fill": "#1a1a1a",
+                  "content": "株式会社サンプル 田中様",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Y0BPw",
+          "name": "Final CTA",
+          "width": "fill_container",
+          "fill": "#6366F1",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "uwLRX",
+              "name": "finalCtaTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "今すぐ無料で始める",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "msR4P",
+              "name": "finalCtaSub",
+              "fill": "#E0E7FF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "クレジットカード不要。いつでも解約可能です。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "cbMNm",
+              "name": "finalCtaBtn",
+              "fill": "#FFFFFF",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "aAF11",
+                  "name": "finalCtaBtnT",
+                  "fill": "#6366F1",
+                  "content": "無料トライアルを始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "1SPUX",
+      "x": 2368,
+      "y": 0,
+      "name": "Landing Page (Tablet)",
+      "theme": {
+        "device": "tablet"
+      },
+      "width": 768,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "JkLE7",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "gap": 32,
+          "padding": [
+            0,
+            24
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "EoKzg",
+              "name": "logo",
+              "fill": "#1a1a1a",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "r6un7",
+              "name": "navRow",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NIRTz",
+                  "name": "nav1",
+                  "fill": "#555",
+                  "content": "Features",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "ziIDK",
+                  "name": "nav2",
+                  "fill": "#555",
+                  "content": "Pricing",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "7laMl",
+                  "name": "nav3",
+                  "fill": "#555",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oY1cI",
+              "name": "ctaHeader",
+              "fill": "#6366F1",
+              "cornerRadius": 8,
+              "padding": [
+                12,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "D8OJa",
+                  "name": "ctaHeaderText",
+                  "fill": "#FFFFFF",
+                  "content": "Get Started",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "4zOOv",
+          "name": "Hero",
+          "width": "fill_container",
+          "fill": "#F8FAFC",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            60,
+            24
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "D84WI",
+              "name": "heroHeadline",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "シンプルで、誰でも使える",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "fEnGN",
+              "name": "heroSub",
+              "fill": "#64748b",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "あなたのビジネスを次のステージへ。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "yrZG4",
+              "name": "ctaHero",
+              "fill": "#6366F1",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                32
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "5CEps",
+                  "name": "ctaHeroText",
+                  "fill": "#FFFFFF",
+                  "content": "無料で始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hKUUs",
+          "name": "Features",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            48,
+            24
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "eXqmF",
+              "name": "featuresTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "3つの特徴",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "yaLbB",
+              "name": "cardsRow",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "LdCn6",
+                  "name": "card1",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HN1hi",
+                      "name": "card1Title",
+                      "fill": "#1a1a1a",
+                      "content": "簡単セットアップ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dQCLs",
+                      "name": "card1Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "数分で始められる、シンプルな導入",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QY19s",
+                  "name": "card2",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5Liko",
+                      "name": "card2Title",
+                      "fill": "#1a1a1a",
+                      "content": "柔軟なカスタマイズ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lLV1U",
+                      "name": "card2Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて自由に調整",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qWTmT",
+                  "name": "card3",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ycsVR",
+                      "name": "card3Title",
+                      "fill": "#1a1a1a",
+                      "content": "安心のサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ohoWz",
+                      "name": "card3Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "いつでも専門チームがサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "DwNaA",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#1e293b",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 24,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "fRL6u",
+              "name": "footerLogo",
+              "fill": "#FFFFFF",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "goqkU",
+              "name": "footerCopy",
+              "fill": "#94a3b8",
+              "content": "2025 Company. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "7Zl9c",
+          "name": "How it works",
+          "width": "fill_container",
+          "fill": "#F8FAFC",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            48,
+            24
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "VbvHZ",
+              "name": "howTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "使い方は3ステップ",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "lztgT",
+              "name": "stepsRow",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "R4Pfe",
+                  "name": "step1",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TBaHX",
+                      "name": "step1Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SJ3fr",
+                          "name": "step1NumT",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "nfpuK",
+                      "name": "step1T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "アカウント作成",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Jlx14",
+                      "name": "step1D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "メールアドレスで無料登録",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GMBBN",
+                  "name": "step2",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nCHlO",
+                      "name": "step2Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yFja2",
+                          "name": "step2NumT",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "rMw0u",
+                      "name": "step2T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "設定をカスタマイズ",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SlJVz",
+                      "name": "step2D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて設定",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fNRro",
+                  "name": "step3",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "W3G4H",
+                      "name": "step3Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3F2sP",
+                          "name": "step3NumT",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "OQbF3",
+                      "name": "step3T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "運用開始",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X7opQ",
+                      "name": "step3D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "すぐに使い始められます",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cKDTv",
+          "name": "Social proof",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            48,
+            24
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "HUo5j",
+              "name": "socialTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "導入企業の声",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "7PNey",
+              "name": "statsRow",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hCcb8",
+                  "name": "stat1",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "437qN",
+                      "name": "stat1Num",
+                      "fill": "#6366F1",
+                      "content": "500+",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BsNFW",
+                      "name": "stat1Label",
+                      "fill": "#64748b",
+                      "content": "導入企業数",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rQM4O",
+                  "name": "stat2",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "U5ufW",
+                      "name": "stat2Num",
+                      "fill": "#6366F1",
+                      "content": "98%",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FHAwk",
+                      "name": "stat2Label",
+                      "fill": "#64748b",
+                      "content": "満足度",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F4tvo",
+                  "name": "stat3",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Z3abY",
+                      "name": "stat3Num",
+                      "fill": "#6366F1",
+                      "content": "24/7",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EyIVU",
+                      "name": "stat3Label",
+                      "fill": "#64748b",
+                      "content": "サポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "uiDe5",
+              "name": "testimonial",
+              "width": "fill_container",
+              "fill": "#F8FAFC",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lDdGH",
+                  "name": "testQuote",
+                  "fill": "#475569",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "導入後、業務効率が大幅に改善しました。サポートも迅速で安心して使えています。",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "3gDrW",
+                  "name": "testAuthor",
+                  "fill": "#1a1a1a",
+                  "content": "株式会社サンプル 田中様",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Z0wcJ",
+          "name": "Final CTA",
+          "width": "fill_container",
+          "fill": "#6366F1",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            48,
+            24
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "LrY34",
+              "name": "finalCtaTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "今すぐ無料で始める",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "s2Kdi",
+              "name": "finalCtaSub",
+              "fill": "#E0E7FF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "クレジットカード不要。いつでも解約可能です。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "8JD5F",
+              "name": "finalCtaBtn",
+              "fill": "#FFFFFF",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JtmVX",
+                  "name": "finalCtaBtnT",
+                  "fill": "#6366F1",
+                  "content": "無料トライアルを始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "AUXPh",
+      "x": 3216,
+      "y": 0,
+      "name": "Landing Page (Phone)",
+      "theme": {
+        "device": "phone"
+      },
+      "width": 390,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "FG23J",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "gap": 32,
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "s7CTC",
+              "name": "logo",
+              "fill": "#1a1a1a",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "DTCAp",
+              "name": "navRow",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "sx0Ie",
+                  "name": "nav1",
+                  "fill": "#555",
+                  "content": "Features",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "aEfxi",
+                  "name": "nav2",
+                  "fill": "#555",
+                  "content": "Pricing",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "rYBqf",
+                  "name": "nav3",
+                  "fill": "#555",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Bi6b3",
+              "name": "ctaHeader",
+              "fill": "#6366F1",
+              "cornerRadius": 8,
+              "padding": [
+                12,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "RR5MS",
+                  "name": "ctaHeaderText",
+                  "fill": "#FFFFFF",
+                  "content": "Get Started",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Duv5m",
+          "name": "Hero",
+          "width": "fill_container",
+          "fill": "#F8FAFC",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            48,
+            16
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ablij",
+              "name": "heroHeadline",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "シンプルで、誰でも使える",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "9Vcct",
+              "name": "heroSub",
+              "fill": "#64748b",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "あなたのビジネスを次のステージへ。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "YvfTN",
+              "name": "ctaHero",
+              "fill": "#6366F1",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                32
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xHTNB",
+                  "name": "ctaHeroText",
+                  "fill": "#FFFFFF",
+                  "content": "無料で始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ZvWQe",
+          "name": "Features",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            40,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "NugxD",
+              "name": "featuresTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "3つの特徴",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "MO1Ks",
+              "name": "cardsRow",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eh2yz",
+                  "name": "card1",
+                  "width": "fill_container",
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BVe0H",
+                      "name": "card1Title",
+                      "fill": "#1a1a1a",
+                      "content": "簡単セットアップ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RvP0t",
+                      "name": "card1Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "数分で始められる、シンプルな導入",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QiHvb",
+                  "name": "card2",
+                  "width": "fill_container",
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fMmGT",
+                      "name": "card2Title",
+                      "fill": "#1a1a1a",
+                      "content": "柔軟なカスタマイズ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iVFT3",
+                      "name": "card2Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて自由に調整",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "podoT",
+                  "name": "card3",
+                  "width": "fill_container",
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RLVHQ",
+                      "name": "card3Title",
+                      "fill": "#1a1a1a",
+                      "content": "安心のサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PzA37",
+                      "name": "card3Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "いつでも専門チームがサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ltmQy",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#1e293b",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            24,
+            16
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "8JhuZ",
+              "name": "footerLogo",
+              "fill": "#FFFFFF",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "WIeRV",
+              "name": "footerCopy",
+              "fill": "#94a3b8",
+              "content": "2025 Company. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gRaDr",
+          "name": "How it works",
+          "width": "fill_container",
+          "fill": "#F8FAFC",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            40,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "9l7Z4",
+              "name": "howTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "使い方は3ステップ",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "VipFk",
+              "name": "stepsRow",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SSeEt",
+                  "name": "step1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Cuzpj",
+                      "name": "step1Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "1GpYg",
+                          "name": "step1NumT",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "t0cXR",
+                      "name": "step1T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "アカウント作成",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JbXdX",
+                      "name": "step1D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "メールアドレスで無料登録",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0oyuD",
+                  "name": "step2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YSwnI",
+                      "name": "step2Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qlXUt",
+                          "name": "step2NumT",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "2dfUZ",
+                      "name": "step2T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "設定をカスタマイズ",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OCt0p",
+                      "name": "step2D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて設定",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mI3dI",
+                  "name": "step3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "r7Fxq",
+                      "name": "step3Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BhFbw",
+                          "name": "step3NumT",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "RZydw",
+                      "name": "step3T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "運用開始",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EhFje",
+                      "name": "step3D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "すぐに使い始められます",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "EDndC",
+          "name": "Social proof",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            40,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "sDrZQ",
+              "name": "socialTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "導入企業の声",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "n0Wyy",
+              "name": "statsRow",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "O4kxy",
+                  "name": "stat1",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o7jHJ",
+                      "name": "stat1Num",
+                      "fill": "#6366F1",
+                      "content": "500+",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vz96d",
+                      "name": "stat1Label",
+                      "fill": "#64748b",
+                      "content": "導入企業数",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WJNb2",
+                  "name": "stat2",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZAzlj",
+                      "name": "stat2Num",
+                      "fill": "#6366F1",
+                      "content": "98%",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rMSNb",
+                      "name": "stat2Label",
+                      "fill": "#64748b",
+                      "content": "満足度",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "r7974",
+                  "name": "stat3",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IPj6C",
+                      "name": "stat3Num",
+                      "fill": "#6366F1",
+                      "content": "24/7",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XtT93",
+                      "name": "stat3Label",
+                      "fill": "#64748b",
+                      "content": "サポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KPJA2",
+              "name": "testimonial",
+              "width": "fill_container",
+              "fill": "#F8FAFC",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QowjW",
+                  "name": "testQuote",
+                  "fill": "#475569",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "導入後、業務効率が大幅に改善しました。サポートも迅速で安心して使えています。",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "2UIpM",
+                  "name": "testAuthor",
+                  "fill": "#1a1a1a",
+                  "content": "株式会社サンプル 田中様",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MwatD",
+          "name": "Final CTA",
+          "width": "fill_container",
+          "fill": "#6366F1",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            48,
+            16
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "cbpWf",
+              "name": "finalCtaTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "今すぐ無料で始める",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "x6qVF",
+              "name": "finalCtaSub",
+              "fill": "#E0E7FF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "クレジットカード不要。いつでも解約可能です。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "BTXmY",
+              "name": "finalCtaBtn",
+              "fill": "#FFFFFF",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "7n7Yz",
+                  "name": "finalCtaBtnT",
+                  "fill": "#6366F1",
+                  "content": "無料トライアルを始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "nMjsf",
+      "x": 3686,
+      "y": 0,
+      "name": "Landing Page Pattern B - Green (Desktop)",
+      "theme": {
+        "device": "desktop"
+      },
+      "width": 1440,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ZW3lr",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "gap": 32,
+          "padding": [
+            0,
+            48
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "kWbOE",
+              "name": "logo",
+              "fill": "#1a1a1a",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "DKwe0",
+              "name": "navRow",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "6Obwa",
+                  "name": "nav1",
+                  "fill": "#555",
+                  "content": "Features",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "DlNua",
+                  "name": "nav2",
+                  "fill": "#555",
+                  "content": "Pricing",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "MLzmj",
+                  "name": "nav3",
+                  "fill": "#555",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Mff9p",
+              "name": "ctaHeader",
+              "fill": "#059669",
+              "cornerRadius": 8,
+              "padding": [
+                12,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CR3QS",
+                  "name": "ctaHeaderText",
+                  "fill": "#FFFFFF",
+                  "content": "Get Started",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "5IDgu",
+          "name": "Hero",
+          "width": "fill_container",
+          "fill": "#ECFDF5",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "TH4ie",
+              "name": "heroHeadline",
+              "fill": "#064e3b",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "シンプルで、誰でも使える",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "6SKNN",
+              "name": "heroSub",
+              "fill": "#047857",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "あなたのビジネスを次のステージへ。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "QDOY9",
+              "name": "ctaHero",
+              "fill": "#059669",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                32
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "x3txN",
+                  "name": "ctaHeroText",
+                  "fill": "#FFFFFF",
+                  "content": "無料で始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "3NOm7",
+          "name": "Features",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "qNb1Y",
+              "name": "featuresTitle",
+              "fill": "#064e3b",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "3つの特徴",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "JpqcF",
+              "name": "cardsRow",
+              "width": "fill_container",
+              "gap": 24,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ktEbh",
+                  "name": "card1",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FuUlZ",
+                      "name": "card1Title",
+                      "fill": "#1a1a1a",
+                      "content": "簡単セットアップ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qer0e",
+                      "name": "card1Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "数分で始められる、シンプルな導入",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "L1KBI",
+                  "name": "card2",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xszmu",
+                      "name": "card2Title",
+                      "fill": "#1a1a1a",
+                      "content": "柔軟なカスタマイズ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "I9Wk6",
+                      "name": "card2Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて自由に調整",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Cjvde",
+                  "name": "card3",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BdQa0",
+                      "name": "card3Title",
+                      "fill": "#1a1a1a",
+                      "content": "安心のサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KzBQH",
+                      "name": "card3Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "いつでも専門チームがサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "c9BnG",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#064e3b",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            32,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ZYNzd",
+              "name": "footerLogo",
+              "fill": "#FFFFFF",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "EfzDX",
+              "name": "footerCopy",
+              "fill": "#6ee7b7",
+              "content": "2025 Company. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "WRXb0",
+          "name": "How it works",
+          "width": "fill_container",
+          "fill": "#ECFDF5",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "doem0",
+              "name": "howTitle",
+              "fill": "#064e3b",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "使い方は3ステップ",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "TtEQE",
+              "name": "stepsRow",
+              "width": "fill_container",
+              "gap": 48,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Cc4ra",
+                  "name": "step1",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Tv0IH",
+                      "name": "step1Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fRN5C",
+                          "name": "step1NumT",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "2tLoL",
+                      "name": "step1T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "アカウント作成",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hjVIy",
+                      "name": "step1D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "メールアドレスで無料登録",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7ms5r",
+                  "name": "step2",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ijBhb",
+                      "name": "step2Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "od7eB",
+                          "name": "step2NumT",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ugF0e",
+                      "name": "step2T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "設定をカスタマイズ",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bL7DX",
+                      "name": "step2D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて設定",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LPCK0",
+                  "name": "step3",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yW8n1",
+                      "name": "step3Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "r41dJ",
+                          "name": "step3NumT",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "raYU1",
+                      "name": "step3T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "運用開始",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NcAz6",
+                      "name": "step3D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "すぐに使い始められます",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vXc3X",
+          "name": "Social proof",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Ych0w",
+              "name": "socialTitle",
+              "fill": "#064e3b",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "導入企業の声",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "5h4Xm",
+              "name": "statsRow",
+              "width": "fill_container",
+              "gap": 64,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "oi8Wd",
+                  "name": "stat1",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "k1VLJ",
+                      "name": "stat1Num",
+                      "fill": "#6366F1",
+                      "content": "500+",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Sg0Kp",
+                      "name": "stat1Label",
+                      "fill": "#64748b",
+                      "content": "導入企業数",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kTN9z",
+                  "name": "stat2",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jsr0B",
+                      "name": "stat2Num",
+                      "fill": "#6366F1",
+                      "content": "98%",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "9YOzy",
+                      "name": "stat2Label",
+                      "fill": "#64748b",
+                      "content": "満足度",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KwkZK",
+                  "name": "stat3",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "afWCA",
+                      "name": "stat3Num",
+                      "fill": "#6366F1",
+                      "content": "24/7",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CTiAk",
+                      "name": "stat3Label",
+                      "fill": "#64748b",
+                      "content": "サポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "aHGvR",
+              "name": "testimonial",
+              "width": 600,
+              "fill": "#F8FAFC",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "d3k5N",
+                  "name": "testQuote",
+                  "fill": "#475569",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "導入後、業務効率が大幅に改善しました。サポートも迅速で安心して使えています。",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "HqNrL",
+                  "name": "testAuthor",
+                  "fill": "#1a1a1a",
+                  "content": "株式会社サンプル 田中様",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "eaiXO",
+          "name": "Final CTA",
+          "width": "fill_container",
+          "fill": "#059669",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "caopc",
+              "name": "finalCtaTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "今すぐ無料で始める",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "Eqe4a",
+              "name": "finalCtaSub",
+              "fill": "#A7F3D0",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "クレジットカード不要。いつでも解約可能です。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "79xZE",
+              "name": "finalCtaBtn",
+              "fill": "#FFFFFF",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KMrCP",
+                  "name": "finalCtaBtnT",
+                  "fill": "#059669",
+                  "content": "無料トライアルを始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "0lu8L",
+      "x": 5206,
+      "y": 0,
+      "name": "Landing Page Pattern C - Dark (Desktop)",
+      "theme": {
+        "device": "desktop"
+      },
+      "width": 1440,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "6Xu7q",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#0f172a",
+          "gap": 32,
+          "padding": [
+            0,
+            48
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "qtR3B",
+              "name": "logo",
+              "fill": "#f8fafc",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "gDbze",
+              "name": "navRow",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "R0N42",
+                  "name": "nav1",
+                  "fill": "#cbd5e1",
+                  "content": "Features",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "5tVDK",
+                  "name": "nav2",
+                  "fill": "#cbd5e1",
+                  "content": "Pricing",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "IkZgJ",
+                  "name": "nav3",
+                  "fill": "#cbd5e1",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cdJGE",
+              "name": "ctaHeader",
+              "fill": "#38bdf8",
+              "cornerRadius": 8,
+              "padding": [
+                12,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xaOhZ",
+                  "name": "ctaHeaderText",
+                  "fill": "#0f172a",
+                  "content": "Get Started",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ZxKV6",
+          "name": "Hero",
+          "width": "fill_container",
+          "fill": "#1e293b",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "R86FG",
+              "name": "heroHeadline",
+              "fill": "#f8fafc",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "シンプルで、誰でも使える",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "icSZe",
+              "name": "heroSub",
+              "fill": "#94a3b8",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "あなたのビジネスを次のステージへ。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "3TCIP",
+              "name": "ctaHero",
+              "fill": "#38bdf8",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                32
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "tM0GH",
+                  "name": "ctaHeroText",
+                  "fill": "#0f172a",
+                  "content": "無料で始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "g5TIk",
+          "name": "Features",
+          "width": "fill_container",
+          "fill": "#0f172a",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "N5RnK",
+              "name": "featuresTitle",
+              "fill": "#f8fafc",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "3つの特徴",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "XeMvf",
+              "name": "cardsRow",
+              "width": "fill_container",
+              "gap": 24,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HOTC1",
+                  "name": "card1",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RwPBX",
+                      "name": "card1Title",
+                      "fill": "#1a1a1a",
+                      "content": "簡単セットアップ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w1zNP",
+                      "name": "card1Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "数分で始められる、シンプルな導入",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CXGG7",
+                  "name": "card2",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KOxuu",
+                      "name": "card2Title",
+                      "fill": "#1a1a1a",
+                      "content": "柔軟なカスタマイズ",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QBH7w",
+                      "name": "card2Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて自由に調整",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ptIr5",
+                  "name": "card3",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YHehw",
+                      "name": "card3Title",
+                      "fill": "#1a1a1a",
+                      "content": "安心のサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "7IAGf",
+                      "name": "card3Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "いつでも専門チームがサポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "e0wqK",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#020617",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            32,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "q3s7i",
+              "name": "footerLogo",
+              "fill": "#f8fafc",
+              "content": "Logo",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "SMovd",
+              "name": "footerCopy",
+              "fill": "#94a3b8",
+              "content": "2025 Company. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "l3QxM",
+          "name": "How it works",
+          "width": "fill_container",
+          "fill": "#1e293b",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "oet1J",
+              "name": "howTitle",
+              "fill": "#f8fafc",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "使い方は3ステップ",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "AmXVV",
+              "name": "stepsRow",
+              "width": "fill_container",
+              "gap": 48,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "W0L04",
+                  "name": "step1",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JmpnM",
+                      "name": "step1Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "2HKjs",
+                          "name": "step1NumT",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "98zlX",
+                      "name": "step1T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "アカウント作成",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "C719q",
+                      "name": "step1D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "メールアドレスで無料登録",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vcrVa",
+                  "name": "step2",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hcpSX",
+                      "name": "step2Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MtasU",
+                          "name": "step2NumT",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "PYCc5",
+                      "name": "step2T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "設定をカスタマイズ",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ljpGt",
+                      "name": "step2D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ニーズに合わせて設定",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pXgdT",
+                  "name": "step3",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ikSgX",
+                      "name": "step3Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#6366F1",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RkbBB",
+                          "name": "step3NumT",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "VoAzX",
+                      "name": "step3T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "運用開始",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jr093",
+                      "name": "step3D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "すぐに使い始められます",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "8xyIf",
+          "name": "Social proof",
+          "width": "fill_container",
+          "fill": "#0f172a",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "bKxbR",
+              "name": "socialTitle",
+              "fill": "#f8fafc",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "導入企業の声",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "ZvOUS",
+              "name": "statsRow",
+              "width": "fill_container",
+              "gap": 64,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "sXCZ9",
+                  "name": "stat1",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CZoEq",
+                      "name": "stat1Num",
+                      "fill": "#6366F1",
+                      "content": "500+",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gd0xn",
+                      "name": "stat1Label",
+                      "fill": "#64748b",
+                      "content": "導入企業数",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GWuMa",
+                  "name": "stat2",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jDhEe",
+                      "name": "stat2Num",
+                      "fill": "#6366F1",
+                      "content": "98%",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3TSVb",
+                      "name": "stat2Label",
+                      "fill": "#64748b",
+                      "content": "満足度",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QvTps",
+                  "name": "stat3",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "1wmuN",
+                      "name": "stat3Num",
+                      "fill": "#6366F1",
+                      "content": "24/7",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RaoBk",
+                      "name": "stat3Label",
+                      "fill": "#64748b",
+                      "content": "サポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "4gSJa",
+              "name": "testimonial",
+              "width": 600,
+              "fill": "#1e293b",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "G5IbU",
+                  "name": "testQuote",
+                  "fill": "#475569",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "導入後、業務効率が大幅に改善しました。サポートも迅速で安心して使えています。",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "IguCS",
+                  "name": "testAuthor",
+                  "fill": "#1a1a1a",
+                  "content": "株式会社サンプル 田中様",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "sWXYM",
+          "name": "Final CTA",
+          "width": "fill_container",
+          "fill": "#0369a1",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "zUsIU",
+              "name": "finalCtaTitle",
+              "fill": "#0f172a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "今すぐ無料で始める",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "TwY1Z",
+              "name": "finalCtaSub",
+              "fill": "#cbd5e1",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "クレジットカード不要。いつでも解約可能です。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "rrwbl",
+              "name": "finalCtaBtn",
+              "fill": "#0f172a",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "F2ZP3",
+                  "name": "finalCtaBtnT",
+                  "fill": "#38bdf8",
+                  "content": "無料トライアルを始める",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "vBToL",
+      "x": 6726,
+      "y": 0,
+      "name": "MUFGスタジアム 施設案内 (Desktop)",
+      "theme": {
+        "device": "desktop"
+      },
+      "width": 1440,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "BZgYZ",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "gap": 32,
+          "padding": [
+            0,
+            48
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "EmIiu",
+              "name": "logo",
+              "fill": "#1a1a1a",
+              "content": "MUFG STADIUM",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "ulZJR",
+              "name": "navRow",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "5OePV",
+                  "name": "nav1",
+                  "fill": "#1a1a1a",
+                  "content": "施設案内",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "IrMff",
+                  "name": "nav2",
+                  "fill": "#1a1a1a",
+                  "content": "アクセス",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "sMmmp",
+                  "name": "nav3",
+                  "fill": "#1a1a1a",
+                  "content": "座席・エリア",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RGWhN",
+              "name": "ctaHeader",
+              "fill": "#E60012",
+              "cornerRadius": 8,
+              "padding": [
+                12,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nuJQd",
+                  "name": "ctaHeaderText",
+                  "fill": "#FFFFFF",
+                  "content": "イベント情報",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "mr06a",
+          "name": "Hero",
+          "width": "fill_container",
+          "fill": "#F5F5F5",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "0RLyu",
+              "name": "heroHeadline",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "MUFGスタジアム 施設案内",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "APn2z",
+              "name": "heroSub",
+              "fill": "#64748b",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "横浜のスタジアムで、最高のひとときを。",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "dxZ8E",
+              "name": "ctaHero",
+              "fill": "#E60012",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                32
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "v5xUZ",
+                  "name": "ctaHeroText",
+                  "fill": "#FFFFFF",
+                  "content": "施設案内を見る",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "l08yV",
+          "name": "Features",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Ms8OH",
+              "name": "featuresTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "施設のご案内",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "U9act",
+              "name": "cardsRow",
+              "width": "fill_container",
+              "gap": 24,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "n5WB5",
+                  "name": "card1",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JfQpe",
+                      "name": "card1Title",
+                      "fill": "#1a1a1a",
+                      "content": "アクセス",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PFrDP",
+                      "name": "card1Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "電車・車・徒歩でのアクセス方法",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3y0la",
+                  "name": "card2",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GDERW",
+                      "name": "card2Title",
+                      "fill": "#1a1a1a",
+                      "content": "座席・エリア",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RxZa2",
+                      "name": "card2Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "スタジアム内の座席・エリア案内",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iPtwg",
+                  "name": "card3",
+                  "width": 280,
+                  "height": 160,
+                  "fill": "#F1F5F9",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "8eFA4",
+                      "name": "card3Title",
+                      "fill": "#1a1a1a",
+                      "content": "フード&ドリンク",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3BIkc",
+                      "name": "card3Desc",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "スタジアム内の飲食施設のご案内",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VNA1p",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#1a1a2e",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            32,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "tbnHv",
+              "name": "footerLogo",
+              "fill": "#FFFFFF",
+              "content": "MUFG STADIUM",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "mGfFS",
+              "name": "footerCopy",
+              "fill": "#94a3b8",
+              "content": "© MUFG Stadium. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "I3kXt",
+          "name": "How it works",
+          "width": "fill_container",
+          "fill": "#F5F5F5",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "9cC2y",
+              "name": "howTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "ご来場の流れ",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "NYZhz",
+              "name": "stepsRow",
+              "width": "fill_container",
+              "gap": 48,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lSXra",
+                  "name": "step1",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xRCg1",
+                      "name": "step1Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#E60012",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5ZOdX",
+                          "name": "step1NumT",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "DEnBb",
+                      "name": "step1T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "会場へお越しください",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JOJIl",
+                      "name": "step1D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "電車・バス・お車でご来場",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XJomd",
+                  "name": "step2",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TpNyh",
+                      "name": "step2Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#E60012",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XIA8D",
+                          "name": "step2NumT",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ksqFo",
+                      "name": "step2T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "チケット・入口",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ItAbt",
+                      "name": "step2D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "入口・持ち物チェック",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KV3nh",
+                  "name": "step3",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hVbSt",
+                      "name": "step3Num",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#E60012",
+                      "cornerRadius": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QUkRv",
+                          "name": "step3NumT",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "bold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "FIBhZ",
+                      "name": "step3T",
+                      "fill": "#1a1a1a",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ご観戦",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1tvZT",
+                      "name": "step3D",
+                      "fill": "#64748b",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "スタジアムでイベントをお楽しみください",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f7szo",
+          "name": "Social proof",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "v5Vi5",
+              "name": "socialTitle",
+              "fill": "#1a1a1a",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "イベント・試合情報",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "frame",
+              "id": "Ex9ES",
+              "name": "statsRow",
+              "width": "fill_container",
+              "gap": 64,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "2AJOV",
+                  "name": "stat1",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "v3Fgi",
+                      "name": "stat1Num",
+                      "fill": "#6366F1",
+                      "content": "500+",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Duho3",
+                      "name": "stat1Label",
+                      "fill": "#64748b",
+                      "content": "導入企業数",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bRYlF",
+                  "name": "stat2",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AVRuH",
+                      "name": "stat2Num",
+                      "fill": "#6366F1",
+                      "content": "98%",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6U8Y6",
+                      "name": "stat2Label",
+                      "fill": "#64748b",
+                      "content": "満足度",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T4F5I",
+                  "name": "stat3",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "962uK",
+                      "name": "stat3Num",
+                      "fill": "#6366F1",
+                      "content": "24/7",
+                      "fontFamily": "Inter",
+                      "fontSize": 36,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "9tLcF",
+                      "name": "stat3Label",
+                      "fill": "#64748b",
+                      "content": "サポート",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qebIN",
+              "name": "testimonial",
+              "width": 600,
+              "fill": "#F8FAFC",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YNYWV",
+                  "name": "testQuote",
+                  "fill": "#475569",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "スタジアムの雰囲気と設備の良さに大満足です。また来たいと思います。",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "jwHv8",
+                  "name": "testAuthor",
+                  "fill": "#1a1a1a",
+                  "content": "観戦者 様",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CmrPH",
+          "name": "Final CTA",
+          "width": "fill_container",
+          "fill": "#E60012",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            80,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "WtssT",
+              "name": "finalCtaTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "イベント・チケット情報",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "bold"
+            },
+            {
+              "type": "text",
+              "id": "n4V9P",
+              "name": "finalCtaSub",
+              "fill": "#E8E8E8",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "試合日程やチケット販売はこちらから",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "TBgjt",
+              "name": "finalCtaBtn",
+              "fill": "#FFFFFF",
+              "cornerRadius": 8,
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CWpIC",
+                  "name": "finalCtaBtnT",
+                  "fill": "#E60012",
+                  "content": "チケット・イベントを見る",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "device": [
+      "desktop",
+      "tablet",
+      "phone"
+    ]
+  },
+  "variables": {
+    "breakpointDesktop": {
+      "type": "number",
+      "value": [
+        {
+          "value": 1440,
+          "theme": {
+            "device": "desktop"
+          }
+        },
+        {
+          "value": 768,
+          "theme": {
+            "device": "tablet"
+          }
+        },
+        {
+          "value": 390,
+          "theme": {
+            "device": "phone"
+          }
+        }
+      ]
+    },
+    "sectionPaddingX": {
+      "type": "number",
+      "value": [
+        {
+          "value": 120,
+          "theme": {
+            "device": "desktop"
+          }
+        },
+        {
+          "value": 32,
+          "theme": {
+            "device": "tablet"
+          }
+        },
+        {
+          "value": 24,
+          "theme": {
+            "device": "phone"
+          }
+        }
+      ]
+    }
+  }
+}

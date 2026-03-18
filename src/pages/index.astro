@@ -1,0 +1,112 @@
+---
+// LP（ランディングページ）1ページ
+// figmamake.md の必須セクションに準拠
+import '../styles/lp.scss';
+---
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>サービス名 | キャッチコピー</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="lp">
+      <!-- ヒーロー -->
+      <header class="hero">
+        <div class="hero__inner">
+          <h1 class="hero__title">ビジネスを、もっとシンプルに。</h1>
+          <p class="hero__sub">日々の業務を効率化し、チームの成果を最大化するクラウドサービスです。</p>
+          <div class="hero__cta">
+            <a href="#cta" class="btn btn--primary">無料で始める</a>
+            <a href="#features" class="btn btn--secondary">機能を見る</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- 特徴・ベネフィット -->
+      <section id="features" class="features">
+        <div class="features__inner">
+          <h2 class="section-title">選ばれる理由</h2>
+          <div class="features__grid">
+            <article class="feature">
+              <span class="feature__icon" aria-hidden="true">⚡</span>
+              <h3 class="feature__title">スピード導入</h3>
+              <p class="feature__text">設定は数分。今すぐ使い始められます。</p>
+            </article>
+            <article class="feature">
+              <span class="feature__icon" aria-hidden="true">🔒</span>
+              <h3 class="feature__title">セキュリティ</h3>
+              <p class="feature__text">企業基準の暗号化とアクセス管理で安心。</p>
+            </article>
+            <article class="feature">
+              <span class="feature__icon" aria-hidden="true">📊</span>
+              <h3 class="feature__title">分析ダッシュボード</h3>
+              <p class="feature__text">リアルタイムで成果を可視化できます。</p>
+            </article>
+            <article class="feature">
+              <span class="feature__icon" aria-hidden="true">🤝</span>
+              <h3 class="feature__title">サポート体制</h3>
+              <p class="feature__text">専任担当が導入から運用まで伴走します。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 社会証明 -->
+      <section class="social-proof">
+        <div class="social-proof__inner">
+          <h2 class="section-title section-title--light">お客様の声</h2>
+          <div class="social-proof__grid">
+            <blockquote class="testimonial">
+              <p class="testimonial__text">導入後、業務時間が約30%削減。チームの満足度も上がりました。</p>
+              <cite class="testimonial__cite">A社 情報システム部 部長</cite>
+            </blockquote>
+            <blockquote class="testimonial">
+              <p class="testimonial__text">サポートが手厚く、初めての導入でもスムーズに進められました。</p>
+              <cite class="testimonial__cite">B社 経営企画室</cite>
+            </blockquote>
+          </div>
+          <div class="social-proof__numbers">
+            <div class="stat">
+              <span class="stat__value">500+</span>
+              <span class="stat__label">導入企業数</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">98%</span>
+              <span class="stat__label">満足度</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section id="cta" class="cta">
+        <div class="cta__inner">
+          <h2 class="cta__title">まずは無料でお試しください</h2>
+          <p class="cta__sub">クレジットカード不要。いつでも解約可能です。</p>
+          <a href="#" class="btn btn--primary btn--large">資料請求・お問い合わせ</a>
+        </div>
+      </section>
+
+      <!-- フッター -->
+      <footer class="footer">
+        <div class="footer__inner">
+          <nav class="footer__nav" aria-label="フッターナビゲーション">
+            <a href="#features">機能</a>
+            <a href="#">料金</a>
+            <a href="#">会社概要</a>
+            <a href="#">お問い合わせ</a>
+          </nav>
+          <div class="footer__sns">
+            <a href="#" class="footer__sns-link" aria-label="Twitter">X</a>
+            <a href="#" class="footer__sns-link" aria-label="LinkedIn">in</a>
+          </div>
+          <p class="footer__copy">&copy; 2025 サービス名. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "lp_temp",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^4.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "volta": {
+    "node": "20.18.0"
+  },
+  "devDependencies": {
+    "sass": "^1.98.0"
+  }
+}

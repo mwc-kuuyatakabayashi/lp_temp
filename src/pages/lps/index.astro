@@ -1,0 +1,57 @@
+---
+import '../../styles/lp.scss';
+
+const lps = [
+  { href: '/lp-desktop.html', name: 'Landing Page (Desktop)', desc: 'デスクトップ向け・紫アクセント', tag: '標準' },
+  { href: '/lp-tablet.html', name: 'Landing Page (Tablet)', desc: 'タブレット向け・768px', tag: '標準' },
+  { href: '/lp-phone.html', name: 'Landing Page (Phone)', desc: 'スマートフォン向け・390px', tag: '標準' },
+  { href: '/lp-pattern-b-green.html', name: 'Landing Page Pattern B', desc: 'グリーンテーマ', tag: 'パターンB' },
+  { href: '/lp-pattern-c-dark.html', name: 'Landing Page Pattern C', desc: 'ダークテーマ・シアンアクセント', tag: 'パターンC' },
+  { href: '/lp-mufg-stadium.html', name: 'MUFGスタジアム 施設案内', desc: '施設案内・アクセス・座席・フード', tag: '施設' },
+];
+---
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LP一覧 | ランディングページ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet" />
+    <style is:global>
+      .lps-page { padding: var(--space-2xl) var(--space-md); max-width: var(--max-width); margin: 0 auto; }
+      .lps-page__back { display: inline-block; margin-bottom: var(--space-lg); color: var(--color-main); text-decoration: none; font-weight: 500; }
+      .lps-page__back:hover { text-decoration: underline; }
+      .lps-page__title { font-family: var(--font-display); font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 700; margin: 0 0 var(--space-sm); color: var(--color-text); }
+      .lps-page__lead { color: var(--color-text-muted); margin: 0 0 var(--space-2xl); font-size: 1rem; }
+      .lps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--space-lg); list-style: none; margin: 0; padding: 0; }
+      .lps-card { display: block; padding: var(--space-lg); background: var(--color-bg); border: 1px solid #e2e8f0; border-radius: 12px; text-decoration: none; color: inherit; transition: box-shadow 0.2s, border-color 0.2s; }
+      .lps-card:hover { border-color: var(--color-main); box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12); }
+      .lps-card__tag { display: inline-block; font-size: 0.75rem; font-weight: 600; color: var(--color-main); background: #eff6ff; padding: 4px 10px; border-radius: 6px; margin-bottom: var(--space-sm); }
+      .lps-card__name { font-family: var(--font-display); font-size: 1.125rem; font-weight: 600; margin: 0 0 var(--space-xs); color: var(--color-text); }
+      .lps-card__desc { font-size: 0.875rem; color: var(--color-text-muted); margin: 0; line-height: 1.5; }
+      .lps-card__arrow { margin-top: var(--space-sm); font-size: 0.875rem; color: var(--color-main); }
+    </style>
+  </head>
+  <body>
+    <div class="lp">
+      <main class="lps-page">
+        <a href="/" class="lps-page__back">← トップへ</a>
+        <h1 class="lps-page__title">LP一覧</h1>
+        <p class="lps-page__lead">public 配下の静的HTMLランディングページです。クリックでプレビューを開きます。</p>
+        <ul class="lps-grid">
+          {lps.map((item) => (
+            <li>
+              <a href={item.href} class="lps-card" target="_blank" rel="noopener noreferrer" aria-label={`${item.name}を開く`}>
+                <span class="lps-card__tag">{item.tag}</span>
+                <h2 class="lps-card__name">{item.name}</h2>
+                <p class="lps-card__desc">{item.desc}</p>
+                <span class="lps-card__arrow">開く →</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </main>
+    </div>
+  </body>
+</html>
